@@ -216,3 +216,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+cat <<EOF >> .gitignore
+
+# ----------------------------
+# Deep Learning Data & Weights (Custom)
+# ----------------------------
+.DS_Store
+*.pkl
+*.pth
+*.mat
+*.tif
+*.png
+EOF
